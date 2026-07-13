@@ -1,0 +1,10 @@
+{
+  "name": "IntelliJ Ultimate Dev",
+  "image": "mcr.microsoft.com/devcontainers/java:21",
+  "features": {
+    "ghcr.io/devcontainers/features/sshd:1": {
+      "version": "latest"
+    }
+  },
+  "postCreateCommand": "java --version"
+}   
